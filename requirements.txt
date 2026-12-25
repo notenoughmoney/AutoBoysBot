@@ -1,0 +1,4 @@
+python-telegram-bot[job-queue]==22.8
+beautifulsoup4==4.15.0
+httpx==0.28.1
+tzdata==2026.6
